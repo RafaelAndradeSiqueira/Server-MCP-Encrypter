@@ -1,0 +1,31 @@
+{
+  "name": "mcp-encrypter",
+  "version": "1.0.0",
+  "description": "Servidor MCP de estudo que expõe criptografia AES-256-CBC como tools, resource e prompts.",
+  "scripts": {
+    "start": "node src/index.ts",
+    "dev": "node --watch --inspect src/index.ts",
+    "test": "node --test tests/**/*.test.ts",
+    "mcp:inspect": "npx @modelcontextprotocol/inspector node src/index.ts",
+    "test:dev": "node --inspect --test --watch tests/**/*.test.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "encryption",
+    "aes-256-cbc",
+    "typescript",
+    "nodejs"
+  ],
+  "author": "Rafael Andrade",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@types/node": "^24.11.0",
+    "zod": "^4.6.7"
+  }
+}
